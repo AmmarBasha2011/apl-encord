@@ -1,0 +1,20 @@
+{
+  "name": "encord",
+  "package": "encord",
+  "version": "1.0.0",
+  "title": "مكتبة encord — مكتبة encord للغة APL للغة APL",
+  "description": "مكتبة encord للغة APL. كلمات عربية للغة APL تلف حزمة encord.",
+  "entry": "encord_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "encord"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "encord"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-encord"
+}
