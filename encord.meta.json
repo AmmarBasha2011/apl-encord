@@ -1,0 +1,16 @@
+{
+ "lib": "encord",
+ "published_words": 2237,
+ "published_funcs": 1735,
+ "published_consts": 502,
+ "dropped_syntax": 2,
+ "dropped_paths": [
+  "encord.beta.scene.internal.upload.RootModel[Annotated[Union[Annotated[Streams, Tag], Annotated[InputPCDStream, Tag], Annotated[ValidatedSceneUrlWithExtension, Tag], Annotated[ValidatedSceneUrlWithFormat, Tag]], FieldInfo(annotation=NoneType, required=True, discriminator=Discriminator(discriminator=<function discriminate_content at 0x7fe241d92340>, custom_error_type=None, custom_error_message=None, custom_error_context=None))]]",
+  "encord.beta.scene.internal.upload.RootModel[Annotated[Union[Annotated[SceneContent, Tag], Annotated[SceneWithConfig, Tag]], FieldInfo(annotation=NoneType, required=True, discriminator=Discriminator(discriminator=<function discriminate_config at 0x7fe241d92480>, custom_error_type=None, custom_error_message=None, custom_error_context=None))]]"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 2235,
+ "after_funcs": 1733,
+ "after_consts": 502,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
