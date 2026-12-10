@@ -3,7 +3,7 @@
  "package": "encord",
  "version": "1.0.0",
  "title": "مكتبة encord للغة APL",
- "description": "مكتبة encord للغة APL. كلمات عربية للغة APL تلف حزمة encord.",
+ "description": "إدارة مشاريع بيانات التعلّم الآلي في Encord بأسماء عربية: نسخ المشاريع وانتظارها.",
  "entry": "encord_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
