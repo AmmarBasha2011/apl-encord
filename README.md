@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة encord للغة APL
 
 مكتبة encord للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `encord`.
